@@ -1,0 +1,145 @@
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  font-family: 'Geist', sans-serif;
+}
+
+/* A4 Page */
+.a4-page {
+  width: 491px;
+  height: 694px;
+  background: white;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Inner Border Box */
+.inner-div {
+  width: 451px;
+  height: 654px;
+  border: 1px solid #caa46a;
+  margin: auto;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Top Corner Logo */
+.corner-logo {
+  width: 14px;
+  position: absolute;
+  top: 40px;
+  right: 40px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #7A542A;
+  margin-bottom: 15px;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+/* Cards */
+.stat-card {
+  background: #EFCE8D;
+  border-radius: 6px;
+  text-align: center;
+  padding: 8px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.stat-card span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* Stars Section */
+.stars {
+  background: #EFCE8D;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.stars img {
+  width: 100px;
+  display: block;
+  margin: auto;
+  margin-bottom: 8px;
+}
+
+
+/* Tagline */
+.tagline {
+  text-align: center;
+  font-size: 10px;
+  margin-bottom: 15px;
+}
+
+/* Partners Title */
+.partners-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #7A542A;
+  margin: 20px 0 15px 0;
+}
+
+/* Partner Logos Grid */
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Individual Partner Card */
+.partner-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.partner-box img {
+  max-height: 20px;
+  max-width: 90%;
+  object-fit: contain;
+}
+
+/* Many More Text */
+.partner-box.more {
+  font-size: 10px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Footer */
+.footer {
+  font-size: 10px;
+  position: absolute;
+  bottom: 8px;
+  left: 20px;
+  color: #777;
+}

@@ -1,0 +1,142 @@
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  font-family: 'Geist', sans-serif;
+}
+
+.a4-page {
+  width: 491px;
+  height: 694px;
+  background: white;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.inner-div {
+  width: 451px;
+  height: 654px;
+  border: 1px solid #caa46a;
+  padding: 18px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.corner-logo {
+  width: 14px;
+  position: absolute;
+  top: 18px;
+  right: 18px;
+}
+
+.title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #7A542A;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #7A542A;
+  margin-bottom: 10px;
+}
+
+.note-box {
+  background: #FFF8E1;
+  padding: 10px 12px;
+  font-size: 10px;
+  color: #45414A;
+  line-height: 1.4;
+  border-radius: 3px;
+  margin-bottom: 14px;
+}
+
+.chart-container img {
+  width: 100%;
+}
+
+.footer {
+  font-size: 10px;
+  position: absolute;
+  bottom: 8px;
+  left: 20px;
+  color: #777;
+}
+
+/* ===== Calculator UI ===== */
+:root{
+  --gold:#c99a2e;
+  --muted:#121212;
+  --border:#e6e6e6;
+  --card:#ffffff;
+  --success:#126d17;
+}
+
+.engine{
+  background:var(--card);
+  border-radius:10px;
+  box-shadow:0 10px 20px rgba(42, 42, 42, 0.05);
+  padding:4px;
+  margin-bottom: 8px;
+  
+}
+
+h1{font-size:9px;margin-bottom:5px;}
+
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1px;}
+
+.ltr{
+  background:linear-gradient(135deg,#f2e4c8,#e6cf9a);
+  padding:5px 10px;
+  border-radius:6px;
+  font-size:9px;
+}
+.ltr .value{font-size:10px;font-weight:700}
+.ltr .label{font-size:9px;opacity:.9}
+
+table{width:100%;border-collapse:separate;border-spacing:0 2px;}
+
+th,td{
+  padding:2px;
+  text-align:right;
+  font-size:9px;
+  font-weight:700;
+}
+
+th:first-child,td:first-child{text-align:left;}
+
+td{
+  background:#fff;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+
+td:first-child{
+  border-left:1px solid var(--border);
+  border-radius:4px 0 0 4px;
+}
+
+td:last-child{
+  border-right:1px solid var(--border);
+  border-radius:0 4px 4px 0;
+}
+
+.group td{
+  background:transparent;
+  border:none;
+  font-size:9px;
+  font-weight:600;
+}
+
+.active{
+  background:linear-gradient(180deg,var(--gold),#e5bf5a)!important;
+  color:white!important;
+}
+
+.net td{background:#fbf7ef;}
+.increase td{background:#f2f8f2;}
+.increase .active{color:var(--success)!important;}
